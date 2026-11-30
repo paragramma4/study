@@ -1,4 +1,0 @@
-few
-blurc
-w
-wr
